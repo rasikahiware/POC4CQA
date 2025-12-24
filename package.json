@@ -10,7 +10,11 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@grapecity/spread-sheets": "^18.2.5",
+    "@grapecity/spread-sheets-charts": "^18.2.5",
+    "@grapecity/spread-sheets-react": "^18.2.5",
     "@mescius/spread-sheets": "^19.0.0",
+    "@mescius/spread-sheets-charts": "^19.0.0",
     "@mescius/spread-sheets-react": "^19.0.0",
     "react": "^17.0.2",
     "react-dom": "^17.0.2"
