@@ -1,9 +1,6 @@
-// import { useState } from 'react'
-// import reactLogo from './assets/react.svg'
-// import viteLogo from '/vite.svg'
 import './App.css';
-import GraphSpreadsheet from './Components/GraphSpreadsheet.tsx';
-// import BrowserMarketShare from './Components/charts.tsx';  
+import GraphSpreadsheet from './Components/Spreadsheet/GraphSpreadsheet.tsx';
+// import BrowserMarketShare from './Components/Spreadsheet/charts.tsx';  
 
 function App() {
   return (

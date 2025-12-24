@@ -23,11 +23,7 @@ const BrowserMarketShare: React.FC = () => {
 
     activeSheet.setArray(0, 0, dataArray);
 
-    /*
-     * ----------------------
-     * Pie Chart
-     * ----------------------
-     */    
+    //Pie Chart    
    const pieChart = activeSheet.charts.add(
       'PieChart',
       GC.Spread.Sheets.Charts.ChartType.pie,
@@ -62,9 +58,7 @@ const BrowserMarketShare: React.FC = () => {
     pieChart.series().set(0, pieSeriesItem);
 
 
-    /*
-     * Doughnut Chart     
-     */
+    //Doughnut Chart
     const doughnutChart = activeSheet.charts.add(
       'DoughnutChart',
       GC.Spread.Sheets.Charts.ChartType.doughnut,
